@@ -4,7 +4,7 @@ See [Benchmark downloads](#benchmark-downloads) for the exact files used by the 
 
 ## Dataset index
 
-| Dataset (`--dataset`) | Variables | Total time steps | Interval | Original source | Benchmark download | Scripts | Prepared path under `Datasets/` |
+| Dataset | Variables | Total time steps | Interval | Original source | Benchmark download | Scripts | Prepared path under `Datasets/` |
 |---|---:|---:|---|---|---|---|---|
 | Weather | 21 | 52,696 | 10 min | [MPI-BGC Weather Station][weather] | [Benchmark CSV](https://huggingface.co/datasets/thuml/Time-Series-Library/resolve/2b66e59ee19dac8f6f19fb5d4997f289fdfea357/weather/weather.csv) | [`weather/`](weather/) | `weather/weather.csv` |
 | Solar | 137 | 52,560 | 10 min | [Solar-Energy data release][solar] | [Benchmark GZIP](https://raw.githubusercontent.com/laiguokun/multivariate-time-series-data/master/solar-energy/solar_AL.txt.gz) | [`solar/`](solar/) | `solar/solar_AL.txt` |
